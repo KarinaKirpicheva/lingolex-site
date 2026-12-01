@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order a translation — LingoLex</title>
+<meta name="description" content="Upload your document, choose language and delivery speed, and get a fixed price for your translation.">
+<link rel="canonical" href="https://lingolex.ge/order.html">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Order a translation — LingoLex">
+<meta property="og:description" content="Upload your document, choose language and delivery speed, and get a fixed price for your translation.">
+<meta property="og:url" content="https://lingolex.ge/order.html">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo" aria-label="LingoLex home">Lingo<span>Lex</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">☰</button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="ka.html" lang="ka" hreflang="ka" class="lang-switch">ქართული</a>
+      <a href="order.html" class="btn btn-small">Order translation</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Order</span>
+    <h1>Order your translation</h1>
+    <p class="lead">Fill in the form and upload your document. We'll reply with a fixed price, deadline and payment link — usually within a few working hours.</p>
+  </div>
+</section>
+
+<section style="padding-top:24px">
+  <div class="container">
+    <div class="grid grid-3" style="margin-bottom:48px">
+      <div class="card"><div class="step-num">1</div><h3>Upload</h3><p>Add your document and choose the languages.</p></div>
+      <div class="card"><div class="step-num">2</div><h3>Confirm &amp; pay</h3><p>We send a fixed price and a secure payment link (card, Apple Pay or Google Pay).</p></div>
+      <div class="card"><div class="step-num">3</div><h3>Receive</h3><p>Your translation arrives by email as a PDF.</p></div>
+    </div>
+
+    <div class="grid grid-2" style="align-items:start">
+      <div class="form-card">
+        <form name="order" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="company_website" enctype="multipart/form-data" class="form">
+          <input type="hidden" name="form-name" value="order">
+          <input type="hidden" name="estimate" value="">
+          <input type="hidden" name="currency" value="GEL">
+          <p class="hidden"><label>Leave this empty: <input name="company_website"></label></p>
+
+          <div class="form-row">
+            <div><label for="name">Full name *</label><input type="text" id="name" name="name" required autocomplete="name"></div>
+            <div><label for="email">Email *</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+          </div>
+          <div><label for="phone">Phone / WhatsApp <span class="muted">(optional)</span></label><input type="tel" id="phone" name="phone" autocomplete="tel"></div>
+
+          <div class="form-row">
+            <div><label for="from">Translate from *</label><input type="text" id="from" name="from_language" required placeholder="e.g. Georgian"></div>
+            <div><label for="to">Translate to *</label><input type="text" id="to" name="to_language" required placeholder="e.g. English"></div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="service">Type of translation *</label>
+              <select id="service" name="service" required>
+                <option value="standard">Standard</option>
+                <option value="certified">Certified (for authorities)</option>
+              </select>
+            </div>
+            <div><label for="pages">Number of pages (approx.)</label><input type="number" id="pages" name="pages" min="1" value="1"></div>
+          </div>
+
+          <fieldset>
+            <legend>Delivery *</legend>
+            <label class="choice"><input type="radio" name="urgency" value="standard" checked> Standard — 3–5 working days</label>
+            <label class="choice"><input type="radio" name="urgency" value="express"> Express — 24–48 hours (+50%)</label>
+          </fieldset>
+
+          <div>
+            <label for="file1">Document *</label>
+            <input type="file" id="file1" name="file1" required accept=".pdf,.jpg,.jpeg,.png,.docx">
+            <input type="file" name="file2" accept=".pdf,.jpg,.jpeg,.png,.docx" style="margin-top:8px" aria-label="Additional document (optional)">
+            <input type="file" name="file3" accept=".pdf,.jpg,.jpeg,.png,.docx" style="margin-top:8px" aria-label="Additional document (optional)">
+            <p class="hint">PDF, JPG, PNG or DOCX. Up to 8 MB in total. Larger files? Email them to <a href="mailto:hello@lingolex.ge">hello@lingolex.ge</a>.</p>
+          </div>
+
+          <div><label for="notes">Notes <span class="muted">(optional)</span></label><textarea id="notes" name="notes" placeholder="Where will the translation be used? Spelling of names? Anything else we should know?"></textarea></div>
+
+          <div class="estimate"><div class="price-toolbar" style="margin-bottom:10px"><span class="muted small">Currency:</span> <div class="currency-switch" role="group" aria-label="Currency">
+      <button type="button" data-cur="GEL">₾ GEL</button><button type="button" data-cur="USD">$ USD</button><button type="button" data-cur="EUR">€ EUR</button>
+    </div></div><div aria-live="polite">Estimated price: <strong id="estimate-value">100 ₾</strong><br><span class="small muted">Final price is confirmed after we review your document.</span></div></div>
+
+          <label class="choice"><input type="checkbox" name="consent" required> I agree to the <a href="terms.html" target="_blank">Terms &amp; Conditions</a> and <a href="privacy.html" target="_blank">Privacy Policy</a>. *</label>
+
+          <button type="submit" class="btn">Send for a fixed price</button>
+        </form>
+      </div>
+
+      <div>
+        <div class="card" style="margin-bottom:24px">
+          <h3>File tips</h3>
+          <ul>
+            <li>A clear phone photo is fine — make sure all corners and stamps are visible.</li>
+            <li>Upload every page, including the back side if it has text or stamps.</li>
+            <li>Check the spelling of names as they appear in your passport.</li>
+          </ul>
+        </div>
+        <div class="card" style="margin-bottom:24px">
+          <h3>What happens next?</h3>
+          <p>We review your document and email you a fixed price, a deadline and a payment link. After payment we start translating, and you receive the result by email.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <h3>Your documents are safe</h3>
+          <p>Files are sent over an encrypted connection, seen only by the translators working on your order, and deleted after the order is completed. <a href="privacy.html">Privacy Policy</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="logo">Lingo<span>Lex</span></a>
+      <p style="margin-top:12px">Any language. Fast. Done right.</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p><a href="mailto:hello@lingolex.ge">hello@lingolex.ge</a><br>
+      Mon–Fri, 10:00–19:00 (Tbilisi time)</p>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <p>Individual Entrepreneur Levan Kvekveskiri<br>ID code: 01901154507<br>Tbilisi, Georgia</p>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <p><a href="privacy.html">Privacy Policy</a><br><a href="terms.html">Terms &amp; Conditions</a></p>
+    </div>
+  </div>
+  <div class="container copy">© <span data-year>2026</span> LingoLex. All rights reserved.</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
