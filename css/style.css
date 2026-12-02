@@ -190,3 +190,8 @@ td strong { color: var(--ink); }
 
 /* Georgian: no forced capitals (would switch to Mtavruli) */
 :lang(ka) .eyebrow, :lang(ka) th { text-transform: none; letter-spacing: 0; }
+
+/* Order page: Tally form + sidebar */
+.order-layout { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: start; }
+@media (max-width: 900px) { .order-layout { grid-template-columns: 1fr; } }
+.tally-card iframe { display: block; border: 0; min-height: 600px; }

@@ -1,4 +1,5 @@
 // LingoLex — small site script: mobile menu, currency switch, price estimate.
+// The order form itself is a Tally embed (see order.html).
 
 // ==== PRICES (example values — set your own) ====
 // Prices are fixed per currency (not converted automatically).
@@ -36,7 +37,7 @@ document.querySelectorAll('[data-year]').forEach(el => { el.textContent = new Da
 let currency = DEFAULT_CURRENCY;
 try { const saved = localStorage.getItem('currency'); if (PRICES[saved]) currency = saved; } catch (e) {}
 
-const form = document.querySelector('form[name="order"]');
+const form = document.querySelector('form[name="estimator"]');
 const out = document.getElementById('estimate-value');
 
 function calcEstimate() {
@@ -48,8 +49,6 @@ function calcEstimate() {
   if (form.urgency.value === 'express') total *= 1 + EXPRESS_MARKUP;
   total = Math.max(total, p.minimum);
   out.textContent = money(total, currency);
-  form.estimate.value = money(total, currency);
-  form.currency.value = currency;
 }
 
 function applyCurrency(cur) {

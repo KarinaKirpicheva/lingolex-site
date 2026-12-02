@@ -1,3 +1,5 @@
+# LingoLex — translation agency website
+
 **Live site:** [lingolex.ge](https://lingolex.ge)
 
 A multilingual business website for LingoLex, a document translation agency in Tbilisi, Georgia. On the site, clients can see the services and prices, get an instant price estimate in GEL, USD or EUR, and send their documents through an online order form.
@@ -10,7 +12,7 @@ A multilingual business website for LingoLex, a document translation agency in T
 - **Two languages:** English site plus a Georgian page (`ka.html`), linked with `hreflang` tags
 - **Currency switcher:** prices in Georgian lari (₾), US dollars ($) or euros (€). The chosen currency is remembered between pages
 - **Live price estimate** on the order form. It is based on the number of pages, the type of translation (standard or certified) and the delivery speed
-- **Order form with file upload** (PDF, JPG, PNG, DOCX), required fields, consent checkbox and spam protection (honeypot)
+- **Order form with file upload**, embedded from Tally (data stored in the EU), with a separate live price estimator next to it
 - **Responsive layout:** mobile menu, fluid type and grids, tested at 375 px and 1280 px
 - **Accessible markup:** semantic HTML5 landmarks, labelled form fields, `aria-*` attributes on the menu, the currency switch and the live price
 - **SEO basics:** a unique title and description on every page, canonical URLs, Open Graph tags, `sitemap.xml`, `robots.txt`
@@ -27,7 +29,7 @@ A multilingual business website for LingoLex, a document translation agency in T
 - **CSS:** custom properties (design tokens), Flexbox, CSS Grid, `clamp()` for fluid type, `:lang()` styling for Georgian script
 - **JavaScript:** mobile navigation, currency switching with `localStorage`, live price calculation
 - **Hosting:** Netlify, deployed automatically from this repository, HTTPS included
-- **Forms:** Netlify Forms
+- **Forms:** Tally for the order form and document uploads, Netlify Forms for the contact form
 - **Payments:** Flitt payment links, sent after the order is confirmed
 
 ## Project structure
@@ -76,9 +78,11 @@ const PRICES = {
 
 ## Roadmap
 
-- [ ] Move the order form to Tally, which allows larger file uploads and stores data in the EU
+- [x] Move the order form to Tally, which allows larger file uploads and stores data in the EU
 - [ ] Automatic online payment via the Flitt hosted checkout (needs a small serverless function)
 - [ ] Full Georgian translation of all pages
 - [ ] Automated tests with Playwright and GitHub Actions
 
 ---
+
+© 2026 LingoLex. All rights reserved.
