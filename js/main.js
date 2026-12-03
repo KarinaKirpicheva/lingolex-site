@@ -1,15 +1,15 @@
 // LingoLex — small site script: mobile menu, currency switch, price estimate.
 // The order form itself is a Tally embed (see order.html).
 
-// ==== PRICES (example values — set your own) ====
+// ==== PRICES ("from" prices per page) ====
 // Prices are fixed per currency (not converted automatically).
 // The pricing table, the Georgian page and the order form all read from here.
 const PRICES = {
-  GEL: { standard: 100, certified: 130, minimum: 100 },
-  USD: { standard: 38,  certified: 50,  minimum: 38 },
-  EUR: { standard: 35,  certified: 45,  minimum: 35 }
+  GEL: { standard: 40, certified: 55, minimum: 40 },
+  USD: { standard: 16, certified: 22, minimum: 16 },
+  EUR: { standard: 15, certified: 20, minimum: 15 }
 };
-const EXPRESS_MARKUP = 0.5;   // +50% for express delivery
+const EXPRESS_MARKUP = 0.3;   // +30% for express delivery
 const DEFAULT_CURRENCY = 'GEL';
 
 function money(amount, cur) {
