@@ -203,3 +203,11 @@ td strong { color: var(--ink); }
   border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px;
 }
 .copy { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+
+/* Logo with icon */
+.logo { display: inline-flex; align-items: center; }
+.logo img { width: 40px; height: 36px; flex: none; margin-right: 10px; }
+.site-footer .logo img { width: 34px; height: 31px; }
+
+/* Main languages highlighted */
+.tile-main { background: var(--brand-soft); border-color: #c9d6ff; color: var(--brand); }
